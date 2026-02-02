@@ -1,0 +1,800 @@
+2026-01-22 11:23:24 | error | Error found | GET | /api/v1/product | Product.fin is not a function 
+TypeError: Product.fin is not a function
+    at /home/senousi/Desktop/Final Project/controllers/product.controller.js:8:35
+    at /home/senousi/Desktop/Final Project/utilities/catch-async.utiliti.js:2:5
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:117:3)
+    at handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at /home/senousi/Desktop/Final Project/node_modules/router/index.js:295:15
+    at processParams (/home/senousi/Desktop/Final Project/node_modules/router/index.js:582:12)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/index.js:291:5)
+2026-01-22 11:23:56 | error | Error found | GET | /api/v1/product | Product.fin is not a function 
+TypeError: Product.fin is not a function
+    at /home/senousi/Desktop/Final Project/controllers/product.controller.js:8:35
+    at /home/senousi/Desktop/Final Project/utilities/catch-async.utiliti.js:2:5
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:117:3)
+    at handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at /home/senousi/Desktop/Final Project/node_modules/router/index.js:295:15
+    at processParams (/home/senousi/Desktop/Final Project/node_modules/router/index.js:582:12)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/index.js:291:5)
+2026-01-22 13:19:01 | error | Error found | POST | /api/v1/product | Cannot destructure property 'name' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'name' of 'req.body' as it is undefined.
+    at exports.addProduct (/home/senousi/Desktop/Final Project/controllers/product.controller.js:20:12)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:117:3)
+    at handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at /home/senousi/Desktop/Final Project/node_modules/router/index.js:295:15
+    at processParams (/home/senousi/Desktop/Final Project/node_modules/router/index.js:582:12)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/index.js:291:5)
+    at Function.handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:186:3)
+2026-01-22 13:20:21 | error | Error found | POST | /api/v1/product | Cannot destructure property 'name' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'name' of 'req.body' as it is undefined.
+    at exports.addProduct (/home/senousi/Desktop/Final Project/controllers/product.controller.js:20:12)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:117:3)
+    at handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at /home/senousi/Desktop/Final Project/node_modules/router/index.js:295:15
+    at processParams (/home/senousi/Desktop/Final Project/node_modules/router/index.js:582:12)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/index.js:291:5)
+    at Function.handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:186:3)
+2026-01-22 13:28:03 | error | Error found | POST | /api/v1/product | Cannot destructure property 'name' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'name' of 'req.body' as it is undefined.
+    at exports.addProduct (/home/senousi/Desktop/Final Project/controllers/product.controller.js:20:12)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:117:3)
+    at handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at /home/senousi/Desktop/Final Project/node_modules/router/index.js:295:15
+    at processParams (/home/senousi/Desktop/Final Project/node_modules/router/index.js:582:12)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/index.js:291:5)
+    at Function.handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:186:3)
+2026-01-22 13:31:16 | error | Error found | POST | /api/v1/product | Cannot destructure property 'name' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'name' of 'req.body' as it is undefined.
+    at exports.addProduct (/home/senousi/Desktop/Final Project/controllers/product.controller.js:20:12)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:117:3)
+    at handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at /home/senousi/Desktop/Final Project/node_modules/router/index.js:295:15
+    at processParams (/home/senousi/Desktop/Final Project/node_modules/router/index.js:582:12)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/index.js:291:5)
+    at Function.handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:186:3)
+2026-01-22 13:32:53 | error | Error found | POST | /api/v1/product | Cannot destructure property 'name' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'name' of 'req.body' as it is undefined.
+    at exports.addProduct (/home/senousi/Desktop/Final Project/controllers/product.controller.js:20:12)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:117:3)
+    at handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at /home/senousi/Desktop/Final Project/node_modules/router/index.js:295:15
+    at processParams (/home/senousi/Desktop/Final Project/node_modules/router/index.js:582:12)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/index.js:291:5)
+    at Function.handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:186:3)
+2026-01-22 13:44:27 | error | Error found | POST | /api/v1/product | There is no category has name teck 
+Error: There is no category has name teck
+    at exports.addProduct (/home/senousi/Desktop/Final Project/controllers/product.controller.js:24:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-22 13:44:42 | error | Error found | POST | /api/v1/product | Product validation failed: imgUrl: Path `imgUrl` is required. 
+ValidationError: Product validation failed: imgUrl: Path `imgUrl` is required.
+    at Document.invalidate (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:3379:32)
+    at validatePath (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:3154:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:3095:3)
+    at async model.validate (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:2672:5)
+    at async model.validateBeforeSave (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/senousi/Desktop/Final Project/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:609:5)
+2026-01-22 13:45:41 | error | Error found | POST | /api/v1/product | Unexpected field 
+MulterError: Unexpected field
+    at wrappedFileFilter (/home/senousi/Desktop/Final Project/node_modules/multer/index.js:40:19)
+    at Multipart.<anonymous> (/home/senousi/Desktop/Final Project/node_modules/multer/lib/make-middleware.js:132:7)
+    at Multipart.emit (node:events:518:28)
+    at HeaderParser.cb (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:358:14)
+    at HeaderParser.push (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:394:37)
+    at feed (/home/senousi/Desktop/Final Project/node_modules/streamsearch/lib/sbmh.js:248:10)
+    at SBMH.push (/home/senousi/Desktop/Final Project/node_modules/streamsearch/lib/sbmh.js:104:16)
+    at Multipart._write (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:567:19)
+    at writeOrBuffer (node:internal/streams/writable:572:12)
+2026-01-22 13:46:31 | error | Error found | POST | /api/v1/product | Unexpected field 
+MulterError: Unexpected field
+    at wrappedFileFilter (/home/senousi/Desktop/Final Project/node_modules/multer/index.js:40:19)
+    at Multipart.<anonymous> (/home/senousi/Desktop/Final Project/node_modules/multer/lib/make-middleware.js:132:7)
+    at Multipart.emit (node:events:518:28)
+    at HeaderParser.cb (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:358:14)
+    at HeaderParser.push (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:394:37)
+    at feed (/home/senousi/Desktop/Final Project/node_modules/streamsearch/lib/sbmh.js:248:10)
+    at SBMH.push (/home/senousi/Desktop/Final Project/node_modules/streamsearch/lib/sbmh.js:104:16)
+    at Multipart._write (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:567:19)
+    at writeOrBuffer (node:internal/streams/writable:572:12)
+2026-01-22 13:49:28 | error | Error found | POST | /api/v1/product | Unexpected field 
+MulterError: Unexpected field
+    at wrappedFileFilter (/home/senousi/Desktop/Final Project/node_modules/multer/index.js:40:19)
+    at Multipart.<anonymous> (/home/senousi/Desktop/Final Project/node_modules/multer/lib/make-middleware.js:132:7)
+    at Multipart.emit (node:events:518:28)
+    at HeaderParser.cb (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:358:14)
+    at HeaderParser.push (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:394:37)
+    at feed (/home/senousi/Desktop/Final Project/node_modules/streamsearch/lib/sbmh.js:248:10)
+    at SBMH.push (/home/senousi/Desktop/Final Project/node_modules/streamsearch/lib/sbmh.js:104:16)
+    at Multipart._write (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:567:19)
+    at writeOrBuffer (node:internal/streams/writable:572:12)
+2026-01-22 13:51:13 | error | Error found | POST | /api/v1/product | ENOENT: no such file or directory, open 'uploads/1769082673487_1.jpeg' 
+Error: ENOENT: no such file or directory, open 'uploads/1769082673487_1.jpeg'
+2026-01-22 13:52:06 | error | Error found | POST | /api/v1/product | Product validation failed: imgUrl: Path `imgUrl` is required. 
+ValidationError: Product validation failed: imgUrl: Path `imgUrl` is required.
+    at Document.invalidate (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:3379:32)
+    at validatePath (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:3154:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:3095:3)
+    at async model.validate (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:2672:5)
+    at async model.validateBeforeSave (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/senousi/Desktop/Final Project/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:609:5)
+2026-01-22 14:13:49 | error | Error found | GET | / | re is not defined 
+ReferenceError: re is not defined
+    at /home/senousi/Desktop/Final Project/app.js:30:5
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:117:3)
+    at handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at /home/senousi/Desktop/Final Project/node_modules/router/index.js:295:15
+    at processParams (/home/senousi/Desktop/Final Project/node_modules/router/index.js:582:12)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/index.js:291:5)
+    at cors (/home/senousi/Desktop/Final Project/node_modules/cors/lib/index.js:188:7)
+2026-01-22 14:13:50 | error | Error found | GET | / | re is not defined 
+ReferenceError: re is not defined
+    at /home/senousi/Desktop/Final Project/app.js:30:5
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:117:3)
+    at handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at /home/senousi/Desktop/Final Project/node_modules/router/index.js:295:15
+    at processParams (/home/senousi/Desktop/Final Project/node_modules/router/index.js:582:12)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/index.js:291:5)
+    at cors (/home/senousi/Desktop/Final Project/node_modules/cors/lib/index.js:188:7)
+2026-01-23 15:24:32 | error | Error found | POST | /api/v1/product | only images allowed 
+Error: only images allowed
+    at fileFilter (/home/senousi/Desktop/Final Project/middlewares/upload.middleware.js:7:14)
+    at wrappedFileFilter (/home/senousi/Desktop/Final Project/node_modules/multer/index.js:44:7)
+    at Multipart.<anonymous> (/home/senousi/Desktop/Final Project/node_modules/multer/lib/make-middleware.js:132:7)
+    at Multipart.emit (node:events:518:28)
+    at HeaderParser.cb (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:358:14)
+    at HeaderParser.push (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:394:37)
+    at feed (/home/senousi/Desktop/Final Project/node_modules/streamsearch/lib/sbmh.js:200:10)
+    at SBMH.push (/home/senousi/Desktop/Final Project/node_modules/streamsearch/lib/sbmh.js:104:16)
+    at Multipart._write (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:567:19)
+2026-01-23 16:00:39 | error | Error found | POST | /api/v1/product | There is no category has name gchhfgutghchd 
+Error: There is no category has name gchhfgutghchd
+    at exports.addProduct (/home/senousi/Desktop/Final Project/controllers/product.controller.js:24:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-23 16:00:53 | error | Error found | POST | /api/v1/product | Cannot read properties of undefined (reading 'filename') 
+TypeError: Cannot read properties of undefined (reading 'filename')
+    at exports.addProduct (/home/senousi/Desktop/Final Project/controllers/product.controller.js:35:71)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-23 16:04:53 | error | Error found | POST | /api/v1/product | Cannot read properties of undefined (reading 'filename') 
+TypeError: Cannot read properties of undefined (reading 'filename')
+    at exports.addProduct (/home/senousi/Desktop/Final Project/controllers/product.controller.js:35:71)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-23 16:12:59 | error | Error found | POST | /api/v1/product | Unexpected field 
+MulterError: Unexpected field
+    at wrappedFileFilter (/home/senousi/Desktop/Final Project/node_modules/multer/index.js:40:19)
+    at Multipart.<anonymous> (/home/senousi/Desktop/Final Project/node_modules/multer/lib/make-middleware.js:132:7)
+    at Multipart.emit (node:events:518:28)
+    at HeaderParser.cb (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:358:14)
+    at HeaderParser.push (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:394:37)
+    at feed (/home/senousi/Desktop/Final Project/node_modules/streamsearch/lib/sbmh.js:248:10)
+    at SBMH.push (/home/senousi/Desktop/Final Project/node_modules/streamsearch/lib/sbmh.js:104:16)
+    at Multipart._write (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:567:19)
+    at writeOrBuffer (node:internal/streams/writable:572:12)
+2026-01-23 16:13:31 | error | Error found | POST | /api/v1/product | Unexpected field 
+MulterError: Unexpected field
+    at wrappedFileFilter (/home/senousi/Desktop/Final Project/node_modules/multer/index.js:40:19)
+    at Multipart.<anonymous> (/home/senousi/Desktop/Final Project/node_modules/multer/lib/make-middleware.js:132:7)
+    at Multipart.emit (node:events:518:28)
+    at HeaderParser.cb (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:358:14)
+    at HeaderParser.push (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:394:37)
+    at feed (/home/senousi/Desktop/Final Project/node_modules/streamsearch/lib/sbmh.js:219:14)
+    at SBMH.push (/home/senousi/Desktop/Final Project/node_modules/streamsearch/lib/sbmh.js:104:16)
+    at Multipart._write (/home/senousi/Desktop/Final Project/node_modules/busboy/lib/types/multipart.js:567:19)
+    at writeOrBuffer (node:internal/streams/writable:572:12)
+2026-01-23 17:27:44 | error | Error found | POST | /api/v1/purchase/approverefund | Cannot destructure property 'purchaseId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'purchaseId' of 'req.body' as it is undefined.
+    at exports.approveRefund (/home/senousi/Desktop/Final Project/controllers/purchase.controller.js:201:12)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:117:3)
+    at handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at /home/senousi/Desktop/Final Project/node_modules/router/index.js:295:15
+    at processParams (/home/senousi/Desktop/Final Project/node_modules/router/index.js:582:12)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/index.js:291:5)
+    at Function.handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:186:3)
+2026-01-23 17:29:52 | error | Error found | POST | /api/v1/purchase/approverefund | Cannot destructure property 'purchaseId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'purchaseId' of 'req.body' as it is undefined.
+    at exports.approveRefund (/home/senousi/Desktop/Final Project/controllers/purchase.controller.js:201:12)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:117:3)
+    at handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at /home/senousi/Desktop/Final Project/node_modules/router/index.js:295:15
+    at processParams (/home/senousi/Desktop/Final Project/node_modules/router/index.js:582:12)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/index.js:291:5)
+    at Function.handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:186:3)
+2026-01-23 17:32:38 | error | Error found | PATCH | /api/v1/purchase/approverefund/696c20e52a63f565dee14b7f | Cast to ObjectId failed for value "{ id: '696c20e52a63f565dee14b7f' }" (type Object) at path "_id" for model "Purchase" 
+CastError: Cast to ObjectId failed for value "{ id: '696c20e52a63f565dee14b7f' }" (type Object) at path "_id" for model "Purchase"
+    at SchemaObjectId.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/cast.js:315:34)
+    at Query.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:5040:12)
+    at Query._castConditions (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._findOne (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2704:8)
+    at model.Query.exec (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:4652:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async exports.approveRefund (/home/senousi/Desktop/Final Project/controllers/purchase.controller.js:202:22)
+2026-01-23 20:31:14 | error | Error found | POST | /api/v1/auth | data and hash arguments required 
+Error: data and hash arguments required
+    at Object.compare (/home/senousi/Desktop/Final Project/node_modules/bcrypt/bcrypt.js:204:17)
+    at /home/senousi/Desktop/Final Project/node_modules/bcrypt/promises.js:26:12
+    at new Promise (<anonymous>)
+    at Object.promise (/home/senousi/Desktop/Final Project/node_modules/bcrypt/promises.js:17:12)
+    at Object.compare (/home/senousi/Desktop/Final Project/node_modules/bcrypt/bcrypt.js:200:25)
+    at exports.logIn (/home/senousi/Desktop/Final Project/controllers/auth.controller.js:11:32)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-23 20:31:27 | error | Error found | POST | /api/v1/auth | data and hash arguments required 
+Error: data and hash arguments required
+    at Object.compare (/home/senousi/Desktop/Final Project/node_modules/bcrypt/bcrypt.js:204:17)
+    at /home/senousi/Desktop/Final Project/node_modules/bcrypt/promises.js:26:12
+    at new Promise (<anonymous>)
+    at Object.promise (/home/senousi/Desktop/Final Project/node_modules/bcrypt/promises.js:17:12)
+    at Object.compare (/home/senousi/Desktop/Final Project/node_modules/bcrypt/bcrypt.js:200:25)
+    at exports.logIn (/home/senousi/Desktop/Final Project/controllers/auth.controller.js:11:32)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-23 20:36:57 | error | Error found | POST | /api/v1/auth | data and hash arguments required 
+Error: data and hash arguments required
+    at Object.compare (/home/senousi/Desktop/Final Project/node_modules/bcrypt/bcrypt.js:204:17)
+    at /home/senousi/Desktop/Final Project/node_modules/bcrypt/promises.js:26:12
+    at new Promise (<anonymous>)
+    at Object.promise (/home/senousi/Desktop/Final Project/node_modules/bcrypt/promises.js:17:12)
+    at Object.compare (/home/senousi/Desktop/Final Project/node_modules/bcrypt/bcrypt.js:200:25)
+    at exports.logIn (/home/senousi/Desktop/Final Project/controllers/auth.controller.js:11:32)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-23 20:52:35 | error | Error found | POST | /api/v1/product | There is no category has name 65a8f1c2e9b1a2d123456789 
+Error: There is no category has name 65a8f1c2e9b1a2d123456789
+    at /home/senousi/Desktop/Final Project/controllers/product.controller.js:24:21
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-23 20:52:54 | error | Error found | POST | /api/v1/product | Cannot read properties of undefined (reading 'filename') 
+TypeError: Cannot read properties of undefined (reading 'filename')
+    at /home/senousi/Desktop/Final Project/controllers/product.controller.js:35:71
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-23 20:53:12 | error | Error found | POST | /api/v1/product | E11000 duplicate key error collection: ecommerceDb.products index: slug_1 dup key: { slug: "samsungas22" } 
+MongoServerError: E11000 duplicate key error collection: ecommerceDb.products index: slug_1 dup key: { slug: "samsungas22" }
+    at InsertOneOperation.handleOk (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:609:5)
+    at async /home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:2714:9
+    at async Promise.all (index 0)
+    at async Function.create (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:2699:11)
+2026-01-23 20:53:28 | error | Error found | POST | /api/v1/product | E11000 duplicate key error collection: ecommerceDb.products index: slug_1 dup key: { slug: "samsungas22" } 
+MongoServerError: E11000 duplicate key error collection: ecommerceDb.products index: slug_1 dup key: { slug: "samsungas22" }
+    at InsertOneOperation.handleOk (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:609:5)
+    at async /home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:2714:9
+    at async Promise.all (index 0)
+    at async Function.create (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:2699:11)
+2026-01-23 23:47:41 | error | Error found | POST | /api/v1/user | Unexpected token '"', "  "firstName"... is not valid JSON 
+SyntaxError: Unexpected token '"', "  "firstName"... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (/home/senousi/Desktop/Final Project/node_modules/body-parser/lib/types/json.js:109:10)
+    at parse (/home/senousi/Desktop/Final Project/node_modules/body-parser/lib/types/json.js:66:15)
+    at /home/senousi/Desktop/Final Project/node_modules/body-parser/lib/read.js:162:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)
+    at invokeCallback (/home/senousi/Desktop/Final Project/node_modules/raw-body/index.js:238:16)
+    at done (/home/senousi/Desktop/Final Project/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/home/senousi/Desktop/Final Project/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+2026-01-24 16:05:16 | error | Error found | POST | /api/v1/subcategory | Cannot destructure property 'name' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'name' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/subcategory.controller.js:5:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-24 16:08:02 | error | Error found | POST | /api/v1/subcategory | Cannot destructure property 'name' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'name' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/subcategory.controller.js:5:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-24 16:10:55 | error | Error found | POST | /api/v1/subcategory | next is not defined 
+ReferenceError: next is not defined
+    at /home/senousi/Desktop/Final Project/controllers/subcategory.controller.js:11:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-24 16:13:45 | error | Error found | POST | /api/v1/subcategory | next is not defined 
+ReferenceError: next is not defined
+    at /home/senousi/Desktop/Final Project/controllers/subcategory.controller.js:11:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-24 16:14:53 | error | Error found | POST | /api/v1/subcategory | next is not defined 
+ReferenceError: next is not defined
+    at /home/senousi/Desktop/Final Project/controllers/subcategory.controller.js:11:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-24 16:16:09 | error | Error found | POST | /api/v1/subcategory | next is not defined 
+ReferenceError: next is not defined
+    at /home/senousi/Desktop/Final Project/controllers/subcategory.controller.js:12:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-24 16:20:14 | error | Error found | POST | /api/v1/subcategory | next is not defined 
+ReferenceError: next is not defined
+    at /home/senousi/Desktop/Final Project/controllers/subcategory.controller.js:11:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-24 21:46:43 | error | Error found | POST | /api/v1/cart | Cart validation failed: user: Path `user` is required. 
+ValidationError: Cart validation failed: user: Path `user` is required.
+    at Document.invalidate (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:3379:32)
+    at validatePath (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:3154:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:3095:3)
+    at async model.validate (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:2672:5)
+    at async model.validateBeforeSave (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/senousi/Desktop/Final Project/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:609:5)
+2026-01-24 21:46:44 | error | Error found | POST | /api/v1/cart | Cart validation failed: user: Path `user` is required. 
+ValidationError: Cart validation failed: user: Path `user` is required.
+    at Document.invalidate (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:3379:32)
+    at validatePath (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:3154:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:3095:3)
+    at async model.validate (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:2672:5)
+    at async model.validateBeforeSave (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/senousi/Desktop/Final Project/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:609:5)
+2026-01-24 22:34:52 | error | Error found | GET | /api/v1/cart/one | Cannot read properties of undefined (reading 'id') 
+TypeError: Cannot read properties of undefined (reading 'id')
+    at exports.getOneCart (/home/senousi/Desktop/Final Project/controllers/cart.controller.js:72:23)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:117:3)
+    at handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at /home/senousi/Desktop/Final Project/node_modules/router/index.js:295:15
+    at processParams (/home/senousi/Desktop/Final Project/node_modules/router/index.js:582:12)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/index.js:291:5)
+    at Function.handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:186:3)
+2026-01-24 23:20:56 | error | Error found | DELETE | /api/v1/cart/full | Cannot destructure property 'userId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'userId' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/cart.controller.js:189:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-24 23:20:59 | error | Error found | DELETE | /api/v1/cart/full | Cannot destructure property 'userId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'userId' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/cart.controller.js:189:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 00:25:29 | error | Error found | GET | /api/v1/user/one | Cannot read properties of undefined (reading 'id') 
+TypeError: Cannot read properties of undefined (reading 'id')
+    at exports.getUserById (/home/senousi/Desktop/Final Project/controllers/user.controller.js:102:29)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:117:3)
+    at handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at /home/senousi/Desktop/Final Project/node_modules/router/index.js:295:15
+    at processParams (/home/senousi/Desktop/Final Project/node_modules/router/index.js:582:12)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/index.js:291:5)
+    at Function.handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:186:3)
+2026-01-25 00:26:13 | error | Error found | GET | /api/v1/user/one | Cannot read properties of undefined (reading 'id') 
+TypeError: Cannot read properties of undefined (reading 'id')
+    at exports.getUserById (/home/senousi/Desktop/Final Project/controllers/user.controller.js:102:29)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:117:3)
+    at handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at /home/senousi/Desktop/Final Project/node_modules/router/index.js:295:15
+    at processParams (/home/senousi/Desktop/Final Project/node_modules/router/index.js:582:12)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/index.js:291:5)
+    at Function.handle (/home/senousi/Desktop/Final Project/node_modules/router/index.js:186:3)
+2026-01-25 00:44:02 | error | Error found | POST | /api/v1/user/activeaddress | Cannot destructure property 'addId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'addId' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/user.controller.js:43:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 00:45:30 | error | Error found | POST | /api/v1/user/activeaddress | Cannot destructure property 'addId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'addId' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/user.controller.js:43:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 00:46:35 | error | Error found | POST | /api/v1/user/activeaddress | Cannot destructure property 'addId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'addId' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/user.controller.js:43:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 09:40:20 | error | Error found | POST | /api/v1/user/activeaddress | Cannot destructure property 'addId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'addId' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/user.controller.js:43:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 09:45:25 | error | Error found | POST | /api/v1/user/activeaddress | Cannot destructure property 'addId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'addId' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/user.controller.js:43:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 09:45:33 | error | Error found | POST | /api/v1/user/activeaddress | Cannot destructure property 'addId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'addId' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/user.controller.js:43:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 09:45:48 | error | Error found | POST | /api/v1/user/activeaddress | Cannot destructure property 'addId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'addId' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/user.controller.js:43:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 09:45:58 | error | Error found | POST | /api/v1/user/activeaddress | Cannot destructure property 'addId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'addId' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/user.controller.js:43:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 09:47:39 | error | Error found | POST | /api/v1/user/activeaddress | Cannot destructure property 'addId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'addId' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/user.controller.js:43:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 09:47:49 | error | Error found | POST | /api/v1/user/activeaddress | Cannot destructure property 'addId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'addId' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/user.controller.js:43:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 09:47:58 | error | Error found | POST | /api/v1/user/activeaddress | Cannot destructure property 'addId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'addId' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/user.controller.js:43:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 09:48:12 | error | Error found | POST | /api/v1/user/activeaddress | Cannot destructure property 'addId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'addId' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/user.controller.js:43:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 09:51:13 | error | Error found | POST | /api/v1/user/activeaddress | Cannot destructure property 'addId' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'addId' of 'req.body' as it is undefined.
+    at /home/senousi/Desktop/Final Project/controllers/user.controller.js:43:12
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 10:45:47 | error | Error found | GET | /api/v1/category/productsbycategory/:undefined | Cast to ObjectId failed for value ":undefined" (type string) at path "category" for model "Product" 
+CastError: Cast to ObjectId failed for value ":undefined" (type string) at path "category" for model "Product"
+    at SchemaObjectId.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:5040:12)
+    at Query._castConditions (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._find (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2401:8)
+    at model.Query.exec (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:4652:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/senousi/Desktop/Final Project/controllers/category.controller.js:65:21
+2026-01-25 10:46:37 | error | Error found | GET | /api/v1/category/productsbycategory/:undefined | Cast to ObjectId failed for value ":undefined" (type string) at path "category" for model "Product" 
+CastError: Cast to ObjectId failed for value ":undefined" (type string) at path "category" for model "Product"
+    at SchemaObjectId.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:5040:12)
+    at Query._castConditions (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._find (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2401:8)
+    at model.Query.exec (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:4652:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/senousi/Desktop/Final Project/controllers/category.controller.js:65:21
+2026-01-25 10:46:39 | error | Error found | GET | /api/v1/category/productsbycategory/:undefined | Cast to ObjectId failed for value ":undefined" (type string) at path "category" for model "Product" 
+CastError: Cast to ObjectId failed for value ":undefined" (type string) at path "category" for model "Product"
+    at SchemaObjectId.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:5040:12)
+    at Query._castConditions (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._find (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2401:8)
+    at model.Query.exec (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:4652:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/senousi/Desktop/Final Project/controllers/category.controller.js:65:21
+2026-01-25 10:46:42 | error | Error found | GET | /api/v1/category/productsbycategory/:undefined | Cast to ObjectId failed for value ":undefined" (type string) at path "category" for model "Product" 
+CastError: Cast to ObjectId failed for value ":undefined" (type string) at path "category" for model "Product"
+    at SchemaObjectId.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:5040:12)
+    at Query._castConditions (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._find (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2401:8)
+    at model.Query.exec (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:4652:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/senousi/Desktop/Final Project/controllers/category.controller.js:65:21
+2026-01-25 10:48:44 | error | Error found | GET | /api/v1/category/productsbycategory/:696e1bf13e716dd7341027cb | Cast to ObjectId failed for value ":696e1bf13e716dd7341027cb" (type string) at path "category" for model "Product" 
+CastError: Cast to ObjectId failed for value ":696e1bf13e716dd7341027cb" (type string) at path "category" for model "Product"
+    at SchemaObjectId.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:5040:12)
+    at Query._castConditions (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._find (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2401:8)
+    at model.Query.exec (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:4652:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/senousi/Desktop/Final Project/controllers/category.controller.js:65:21
+2026-01-25 10:48:49 | error | Error found | GET | /api/v1/category/productsbycategory/:6975d1474ccb10f32f6e15ca | Cast to ObjectId failed for value ":6975d1474ccb10f32f6e15ca" (type string) at path "category" for model "Product" 
+CastError: Cast to ObjectId failed for value ":6975d1474ccb10f32f6e15ca" (type string) at path "category" for model "Product"
+    at SchemaObjectId.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:5040:12)
+    at Query._castConditions (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._find (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2401:8)
+    at model.Query.exec (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:4652:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/senousi/Desktop/Final Project/controllers/category.controller.js:65:21
+2026-01-25 10:49:29 | error | Error found | GET | /api/v1/category/productsbycategory/:696e1bf13e716dd7341027cb | Cast to ObjectId failed for value ":696e1bf13e716dd7341027cb" (type string) at path "category" for model "Product" 
+CastError: Cast to ObjectId failed for value ":696e1bf13e716dd7341027cb" (type string) at path "category" for model "Product"
+    at SchemaObjectId.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:5040:12)
+    at Query._castConditions (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._find (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2401:8)
+    at model.Query.exec (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:4652:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/senousi/Desktop/Final Project/controllers/category.controller.js:65:21
+2026-01-25 11:20:29 | error | Error found | GET | /api/v1/subcategory/productsBysubcategory/696e1c033e716dd7341027cd | Product is not defined 
+ReferenceError: Product is not defined
+    at /home/senousi/Desktop/Final Project/controllers/subcategory.controller.js:67:21
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 11:21:01 | error | Error found | GET | /api/v1/subcategory/productsBysubcategory/696e1c033e716dd7341027cd | Product is not defined 
+ReferenceError: Product is not defined
+    at /home/senousi/Desktop/Final Project/controllers/subcategory.controller.js:67:21
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at /home/senousi/Desktop/Final Project/middlewares/role.middleware.js:6:9
+    at Layer.handleRequest (/home/senousi/Desktop/Final Project/node_modules/router/lib/layer.js:152:17)
+    at next (/home/senousi/Desktop/Final Project/node_modules/router/lib/route.js:157:13)
+    at exports.authenticate (/home/senousi/Desktop/Final Project/middlewares/auth.middleware.js:14:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 14:34:42 | error | Error found | POST | /api/v1/purchase | There is no products tomake an order 
+Error: There is no products tomake an order
+    at /home/senousi/Desktop/Final Project/controllers/purchase.controller.js:29:21
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-25 14:40:28 | error | Error found | POST | /api/v1/cart | E11000 duplicate key error collection: ecommerceDb.carts index: user_1 dup key: { user: ObjectId('69751d350ee04a83582542ed') } 
+MongoServerError: E11000 duplicate key error collection: ecommerceDb.carts index: user_1 dup key: { user: ObjectId('69751d350ee04a83582542ed') }
+    at InsertOneOperation.handleOk (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:609:5)
+    at async /home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:2714:9
+    at async Promise.all (index 0)
+    at async Function.create (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:2699:11)
+2026-01-25 14:40:29 | error | Error found | POST | /api/v1/cart | E11000 duplicate key error collection: ecommerceDb.carts index: user_1 dup key: { user: ObjectId('69751d350ee04a83582542ed') } 
+MongoServerError: E11000 duplicate key error collection: ecommerceDb.carts index: user_1 dup key: { user: ObjectId('69751d350ee04a83582542ed') }
+    at InsertOneOperation.handleOk (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:609:5)
+    at async /home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:2714:9
+    at async Promise.all (index 0)
+    at async Function.create (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:2699:11)
+2026-01-25 14:40:40 | error | Error found | POST | /api/v1/cart | E11000 duplicate key error collection: ecommerceDb.carts index: user_1 dup key: { user: ObjectId('69751d350ee04a83582542ed') } 
+MongoServerError: E11000 duplicate key error collection: ecommerceDb.carts index: user_1 dup key: { user: ObjectId('69751d350ee04a83582542ed') }
+    at InsertOneOperation.handleOk (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:609:5)
+    at async /home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:2714:9
+    at async Promise.all (index 0)
+    at async Function.create (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:2699:11)
+2026-01-25 14:41:09 | error | Error found | POST | /api/v1/cart | E11000 duplicate key error collection: ecommerceDb.carts index: user_1 dup key: { user: ObjectId('69751d350ee04a83582542ed') } 
+MongoServerError: E11000 duplicate key error collection: ecommerceDb.carts index: user_1 dup key: { user: ObjectId('69751d350ee04a83582542ed') }
+    at InsertOneOperation.handleOk (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:609:5)
+    at async /home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:2714:9
+    at async Promise.all (index 0)
+    at async Function.create (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:2699:11)
+2026-01-25 20:37:33 | error | Error found | DELETE | /api/v1/purchase/cancelmypurchase/69760ea775da4e5e3887f47c | purchaseId is not defined 
+ReferenceError: purchaseId is not defined
+    at /home/senousi/Desktop/Final Project/controllers/purchase.controller.js:62:46
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-26 11:03:02 | error | Error found | PUT | /api/v1/purchase/changepurchsestatus/697674dcd789136b09db24e8/status | allowedStatus.includes is not a function 
+TypeError: allowedStatus.includes is not a function
+    at /home/senousi/Desktop/Final Project/controllers/purchase.controller.js:199:23
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-26 11:04:14 | error | Error found | PUT | /api/v1/purchase/changepurchsestatus/697674dcd789136b09db24e8/status | allowedStatus.includes is not a function 
+TypeError: allowedStatus.includes is not a function
+    at /home/senousi/Desktop/Final Project/controllers/purchase.controller.js:199:23
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-26 22:05:01 | error | Error found | POST | /api/v1/purchase/rejectrefund/:697757a6f7bbfa0c6702e6bf | Cast to ObjectId failed for value ":697757a6f7bbfa0c6702e6bf" (type string) at path "_id" for model "Purchase" 
+CastError: Cast to ObjectId failed for value ":697757a6f7bbfa0c6702e6bf" (type string) at path "_id" for model "Purchase"
+    at SchemaObjectId.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:5040:12)
+    at Query._castConditions (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._findOne (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:2704:8)
+    at model.Query.exec (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/query.js:4652:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/senousi/Desktop/Final Project/controllers/purchase.controller.js:330:22
+2026-01-27 13:56:20 | error | Error found | DELETE | /api/v1/cart/refusechanges/6975d2304ccb10f32f6e15d6 | Cart validation failed: totalQuantity: Cast to Number failed for value "NaN" (type number) at path "totalQuantity" 
+ValidationError: Cart validation failed: totalQuantity: Cast to Number failed for value "NaN" (type number) at path "totalQuantity"
+    at Document.invalidate (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:3379:32)
+    at model.$set (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:1504:12)
+    at model.set [as totalQuantity] (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/helpers/document/compile.js:205:19)
+    at /home/senousi/Desktop/Final Project/controllers/cart.controller.js:166:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-27 13:56:41 | error | Error found | DELETE | /api/v1/cart/refusechanges/6975d2304ccb10f32f6e15d6 | Cart validation failed: totalQuantity: Cast to Number failed for value "NaN" (type number) at path "totalQuantity" 
+ValidationError: Cart validation failed: totalQuantity: Cast to Number failed for value "NaN" (type number) at path "totalQuantity"
+    at Document.invalidate (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:3379:32)
+    at model.$set (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:1504:12)
+    at model.set [as totalQuantity] (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/helpers/document/compile.js:205:19)
+    at /home/senousi/Desktop/Final Project/controllers/cart.controller.js:166:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-27 13:57:09 | error | Error found | DELETE | /api/v1/cart/refusechanges/6975d2304ccb10f32f6e15d6 | Cart validation failed: totalQuantity: Cast to Number failed for value "NaN" (type number) at path "totalQuantity" 
+ValidationError: Cart validation failed: totalQuantity: Cast to Number failed for value "NaN" (type number) at path "totalQuantity"
+    at Document.invalidate (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:3379:32)
+    at model.$set (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/document.js:1504:12)
+    at model.set [as totalQuantity] (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/helpers/document/compile.js:205:19)
+    at /home/senousi/Desktop/Final Project/controllers/cart.controller.js:166:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-27 14:06:01 | error | Error found | DELETE | /api/v1/cart/refusechanges/6975d2304ccb10f32f6e15d6 | p is not defined 
+ReferenceError: p is not defined
+    at /home/senousi/Desktop/Final Project/controllers/cart.controller.js:164:36
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-27 14:12:57 | error | Error found | DELETE | /api/v1/cart/refusechanges/6975d2304ccb10f32f6e15d6 | p is not defined 
+ReferenceError: p is not defined
+    at /home/senousi/Desktop/Final Project/controllers/cart.controller.js:164:36
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-02-01 12:04:32 | error | Error found | POST | /api/v1/product | E11000 duplicate key error collection: ecommerceDb.products index: slug_1 dup key: { slug: "men-shirt" } 
+MongoServerError: E11000 duplicate key error collection: ecommerceDb.products index: slug_1 dup key: { slug: "men-shirt" }
+    at InsertOneOperation.handleOk (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/senousi/Desktop/Final Project/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:609:5)
+    at async /home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:2714:9
+    at async Promise.all (index 0)
+    at async Function.create (/home/senousi/Desktop/Final Project/node_modules/mongoose/lib/model.js:2699:11)
